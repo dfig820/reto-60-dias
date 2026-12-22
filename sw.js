@@ -1,4 +1,4 @@
-const CACHE = "reto60-v1";
+const CACHE = "reto60-v2";
 const ARCHIVOS = ["./", "./index.html", "./manifest.webmanifest",
                   "./icon-192.png", "./icon-512.png", "./icon-180.png"];
 
